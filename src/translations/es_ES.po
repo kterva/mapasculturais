@@ -35585,9 +35585,6 @@ msgstr "Iluminador"
 #~ msgid "Selecione o município: "
 #~ msgstr "Seleccione el municipio: "
 
-#~ msgid "Editar link"
-#~ msgstr "Editar Enlace"
-
 #~ msgid "Selecione o tipo: "
 #~ msgstr "Seleccione el tipo: "
 
@@ -40634,6 +40631,2343 @@ msgstr "Diariamente del %s de %s al %s de %s de %s a las %s"
 #: src/modules/Opportunities/views/registration/pdf.php
 msgid "Logo"
 msgstr "Logo"
+
+msgid "Organização transferida para:"
+msgstr "Organización transferida a:"
+
+msgid "O período de avaliação terminou. Reabrir avaliações não libera a edição pelo avaliador."
+msgstr "El período de evaluación terminó. Reabrir evaluaciones no habilita la edición por parte del evaluador."
+
+msgid "Portfólio"
+msgstr "Portafolio"
+
+msgid "Confirmar reabertura"
+msgstr "Confirmar reapertura"
+
+msgid "Não isenta"
+msgstr "Sin pase automático"
+
+msgid "Atenção: se o resultado final já estiver publicado, ele será <strong>publicado novamente</strong> e os selos serão <strong>reaplicados</strong>, sobrescrevendo ajustes de selos feitos manualmente após a publicação."
+msgstr "Atención: si el resultado final ya está publicado, se <strong>publicará de nuevo</strong> y los sellos se <strong>volverán a aplicar</strong>, sobrescribiendo los ajustes de sellos hechos manualmente después de la publicación."
+
+msgid "A API de designações de correção não está registrada no backend."
+msgstr "La API de designaciones de revisión no está registrada en el backend."
+
+msgid "Validado por {authority}. Este campo expirou em {date} e precisa ser atualizado."
+msgstr "Validado por {authority}. Este campo venció el {date} y debe actualizarse."
+
+msgid "Organizações"
+msgstr "Organizaciones"
+
+msgid "Informe a data e a hora do novo prazo."
+msgstr "Indique la fecha y la hora del nuevo plazo."
+
+msgid "Você foi designado(a) corretor(a) da avaliação da inscrição %s em %s. Prazo para correção: %s."
+msgstr "Fue designado/a revisor/a de la evaluación de la inscripción %s en %s. Plazo para la revisión: %s."
+
+msgid "Editar gráfico"
+msgstr "Editar gráfico"
+
+msgid "Sem permissão para acessar o ambiente de correção"
+msgstr "Sin permiso para acceder al entorno de revisión"
+
+msgid "Tem certeza que deseja despublicar o resultado do recurso?"
+msgstr "¿Seguro que desea despublicar el resultado del reclamo?"
+
+msgid "Alterar prazo"
+msgstr "Cambiar plazo"
+
+msgid "Anexar comprovação de Comunidade Tradicional - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar comprobante de comunidad tradicional - Formatos: (png, jpeg, pdf)"
+
+msgid "PRAZO: "
+msgstr "PLAZO: "
+
+msgid "Unidade de tempo"
+msgstr "Unidad de tiempo"
+
+msgid "Campo desbloqueado para edição"
+msgstr "Campo desbloqueado para edición"
+
+msgid "Status inválido para designação de correção."
+msgstr "Estado no válido para la designación de revisión."
+
+msgid "Designar corretores de nota"
+msgstr "Designar revisores de nota"
+
+msgid "Passaporte"
+msgstr "Pasaporte"
+
+msgid "Não há avaliações enviadas para este avaliador."
+msgstr "No hay evaluaciones enviadas para este evaluador."
+
+msgid "O valor do período deve ser um número inteiro"
+msgstr "El valor del período debe ser un número entero"
+
+msgid "Correção de notas por recurso desabilitada"
+msgstr "Revisión de notas por reclamo deshabilitada"
+
+msgid "Média corrigida (vigente)"
+msgstr "Promedio corregido (vigente)"
+
+msgid "Não existem dados cadastrados nesta seção."
+msgstr "No hay datos registrados en esta sección."
+
+msgid "O escopo de campos do formulário não pode ser vazio: selecione ao menos um campo ou omita formFields para liberar todos."
+msgstr "El alcance de campos del formulario no puede estar vacío: seleccione al menos un campo u omita formFields para habilitar todos."
+
+msgid "Recursos de acessibilidade física arquitetônica"
+msgstr "Recursos de accesibilidad física arquitectónica"
+
+msgid "Totalmente Válido"
+msgstr "Totalmente válido"
+
+msgid "Essa pessoa não compartilhou dados de endereço."
+msgstr "Esta persona no compartió datos de domicilio."
+
+msgid "Essa pessoa não possui administradores."
+msgstr "Esta persona no tiene administradores."
+
+msgid "Anexar documento-modelo"
+msgstr "Adjuntar documento modelo"
+
+msgid "%s de %s avaliações com designação · %s enviadas"
+msgstr "%s de %s evaluaciones con designación · %s enviadas"
+
+msgid "selo(s) não disponível(is) por falta de permissão"
+msgstr "sello(s) no disponible(s) por falta de permiso"
+
+msgid "O agente com id %s não foi encontrado."
+msgstr "No se encontró el agente con id %s."
+
+msgid "Não foi possível cancelar a designação."
+msgstr "No se pudo cancelar la designación."
+
+msgid "Informe apenas um dos parâmetros: registration (listagem por inscrição) ou opportunity (listagem por oportunidade)."
+msgstr "Indique solo uno de los parámetros: registration (listado por inscripción) u opportunity (listado por oportunidad)."
+
+msgid "Administradores do perfil podem visualizar e editar os dados públicos e pessoais do agente cultural que administram, além de fazer inscrições em seu nome nas oportunidades vinculadas na plataforma e transferir,editar e/ou excluir suas entidades. A administração dos perfis só e possivel mediante a autorização do proprietário do perfil."
+msgstr "Los administradores del perfil pueden ver y editar los datos públicos y personales del agente cultural que administran, además de hacer inscripciones en su nombre en las oportunidades vinculadas en la plataforma y transferir, editar o eliminar sus entidades. La administración de perfiles solo es posible con la autorización del propietario del perfil."
+
+msgid "Defina quais campos do formulário o corretor designado poderá consultar."
+msgstr "Defina qué campos del formulario podrá consultar el revisor designado para volver a analizar la inscripción y corregir la nota."
+
+msgid "Corretor substituído com sucesso."
+msgstr "Revisor reemplazado con éxito."
+
+msgid "todos liberados"
+msgstr "todos habilitados"
+
+msgid "O prazo individual passa a ser %s, prevalecendo sobre o prazo global da fase."
+msgstr "El plazo individual pasa a ser %s y prevalece sobre el plazo global de la fase."
+
+msgid "Você ainda não adicionou nenhum colaborador neste projeto."
+msgstr "Todavía no agregó ningún colaborador a este proyecto."
+
+msgid "Dispensar da exigência"
+msgstr "No exigir el convenio"
+
+msgid "avaliações enviadas de"
+msgstr "evaluaciones enviadas de"
+
+msgid "Finalizadas"
+msgstr "Finalizadas"
+
+msgid "Esta fase não é a fase final com exigência de termo de execução ativa."
+msgstr "Esta fase no es la fase final con exigencia de convenio de ejecución activa."
+
+msgid "Preencha com os números das inscrições em que deseja aplicar o resultado das avaliações, separados por vírgula."
+msgstr "Complete con los números de las inscripciones a las que quiere aplicar el resultado de las evaluaciones, separados por comas."
+
+msgid "Data e hora de prazo inválida."
+msgstr "Fecha y hora de plazo no válidas."
+
+msgid "Desativar autoaplicação"
+msgstr "Desactivar autoaplicación"
+
+msgid "editar organização"
+msgstr "editar organización"
+
+msgid "desde"
+msgstr "desde"
+
+msgid "Supra espaço"
+msgstr "Superespacio"
+
+msgid "O campo %s não corresponde ao valor derivado da avaliação original (%s)."
+msgstr "El campo %s no corresponde al valor derivado de la evaluación original (%s)."
+
+msgid "Ver todas"
+msgstr "Ver todas"
+
+msgid "X (antigo twitter)"
+msgstr "X (antes Twitter)"
+
+msgid "Certidão de Prestação de Contas"
+msgstr "Certificado de rendición de cuentas"
+
+msgid "criar organização"
+msgstr "crear organización"
+
+msgid "Validação pendente"
+msgstr "Validación pendiente"
+
+msgid "Impedir que a inscrição sem termo siga para a execução/prestação final"
+msgstr "Impedir que la inscripción sin convenio avance a la ejecución o rendición final"
+
+msgid "Prazo individual de envio do termo de execução"
+msgstr "Plazo individual de envío del convenio de ejecución"
+
+msgid "Correção oficial"
+msgstr "Revisión oficial"
+
+msgid "Atenção: se o resultado do recurso já estiver publicado, ele será <strong>publicado novamente</strong> e os selos serão <strong>reaplicados</strong>, sobrescrevendo ajustes de selos feitos manualmente após a publicação."
+msgstr "Atención: si el resultado del reclamo ya está publicado, se <strong>publicará de nuevo</strong> y los sellos se <strong>volverán a aplicar</strong>, sobrescribiendo los ajustes de sellos hechos manualmente después de la publicación."
+
+msgid "Correção de avaliação enviada em %s"
+msgstr "Revisión de evaluación enviada el %s"
+
+msgid "Prazo de correção alterado em %s"
+msgstr "Plazo de revisión modificado el %s"
+
+msgid "Essa pessoa não possui colaboradores."
+msgstr "Esta persona no tiene colaboradores."
+
+msgid "Este agente já atingiu o limite de inscrições nessa oportunidade. Selecione outro agente."
+msgstr "Este agente ya alcanzó el límite de inscripciones en esta oportunidad. Seleccione otro agente."
+
+msgid "Resultado do recurso despublicado com sucesso"
+msgstr "Resultado del reclamo despublicado con éxito"
+
+msgid "Nenhum convite enviado pendente."
+msgstr "Ninguna invitación enviada pendiente."
+
+msgid "Salvar prazo"
+msgstr "Guardar plazo"
+
+msgid "Tipo de agente"
+msgstr "Tipo de agente"
+
+msgid "A unidade do período deve ser um dos valores: day, month, year"
+msgstr "La unidad del período debe ser uno de estos valores: day, month, year"
+
+msgid "Já existe uma designação ativa para esta avaliação. Substitua ou conclua a designação existente antes de criar outra."
+msgstr "Ya existe una designación activa para esta evaluación. Reemplace o concluya la designación existente antes de crear otra."
+
+msgid "Remover campo"
+msgstr "Quitar campo"
+
+msgid "ver todas"
+msgstr "ver todas"
+
+msgid "adicionar link"
+msgstr "agregar enlace"
+
+msgid "O ID da fase é obrigatório."
+msgstr "El ID de la fase es obligatorio."
+
+msgid "Baixar termos de execução"
+msgstr "Descargar convenios de ejecución"
+
+msgid "Avaliação corrigida"
+msgstr "Evaluación corregida"
+
+msgid "Campos visíveis para o corretor"
+msgstr "Campos visibles para el revisor"
+
+msgid "Informe a oportunidade, o avaliador e as avaliações enviadas."
+msgstr "Indique la oportunidad, el evaluador y las evaluaciones enviadas."
+
+msgid "Não há dados suficientes para gerar este gráfico com os filtros atuais."
+msgstr "No hay datos suficientes para generar este gráfico con los filtros actuales."
+
+msgid "Nenhum selo validador configurado. A isenção automática está desativada nesta fase."
+msgstr "Ningún sello validador configurado. El pase automático está desactivado en esta fase."
+
+msgid "Sim, desativar"
+msgstr "Sí, desactivar"
+
+msgid "O resultado consolidado será aplicado ao status da inscrição quando o corretor enviar a correção."
+msgstr "El resultado consolidado se aplicará al estado de la inscripción cuando el revisor envíe la revisión."
+
+msgid "São outros espaços cadastrados na plataforma que possuem algum vínculo com o espaço atual."
+msgstr "Son otros espacios registrados en la plataforma que tienen algún vínculo con el espacio actual."
+
+msgid "Descrição do link"
+msgstr "Descripción del enlace"
+
+msgid "Essa pessoa não possui espaços."
+msgstr "Esta persona no tiene espacios."
+
+msgid "Não existe inscrição com o ID %s."
+msgstr "No existe una inscripción con el ID %s."
+
+msgid "A fase está aberta e já possui inscrições enviadas. A configuração de avaliação automática por selos não pode mais ser alterada nem desativada."
+msgstr "La fase está abierta y ya tiene inscripciones enviadas. La configuración de evaluación automática por sellos ya no puede modificarse ni desactivarse."
+
+msgid "Esse projeto não possui selos."
+msgstr "Este proyecto no tiene sellos."
+
+msgid "Não foi possível carregar as avaliações enviadas."
+msgstr "No se pudieron cargar las evaluaciones enviadas."
+
+msgid "O escopo de critérios não pode ser vazio: selecione ao menos um critério ou envie a designação sem restrição (releasedScope nulo libera todos)."
+msgstr "El alcance de criterios no puede estar vacío: seleccione al menos un criterio o envíe la designación sin restricción (releasedScope nulo habilita todos)."
+
+msgid "Designação não encontrada ou correção de notas desabilitada."
+msgstr "Designación no encontrada o revisión de notas deshabilitada."
+
+msgid "Oferece acessibilidade"
+msgstr "Ofrece accesibilidad"
+
+msgid "Excluir link"
+msgstr "Eliminar enlace"
+
+msgid "Exigir termo de execução assinado"
+msgstr "Exigir convenio de ejecución firmado"
+
+msgid "Sem agente"
+msgstr "Sin agente"
+
+msgid "Parecer do recurso: visível"
+msgstr "Dictamen del reclamo: visible"
+
+msgid "Confirme os campos no formulário de inscrição"
+msgstr "Confirme los campos en el formulario de inscripción"
+
+msgid "Autoaplicação já marcada"
+msgstr "Autoaplicación ya marcada"
+
+msgid "Não foi possível trocar o agente vinculado."
+msgstr "No se pudo cambiar el agente vinculado."
+
+msgid "Somente para avaliações de habilitação documental"
+msgstr "Solo para evaluaciones de habilitación documental"
+
+msgid "Esse espaço não compartilhou dados de endereço."
+msgstr "Este espacio no compartió datos de domicilio."
+
+msgid "Ao desmarcar esta opção, o selo voltará a ser visível publicamente. Certifique-se de que não há dados protegidos sendo expostos. Deseja continuar?"
+msgstr "Al desmarcar esta opción, el sello volverá a ser visible públicamente. Asegúrese de que no se estén exponiendo datos personales. ¿Desea continuar?"
+
+msgid "Lembrete do prazo do termo de execução enviado para o prazo"
+msgstr "Recordatorio del plazo del convenio de ejecución enviado antes del plazo"
+
+msgid "Esse projeto não possui oportunidades."
+msgstr "Este proyecto no tiene oportunidades."
+
+msgid "O campo \"%s\" do selo %d não é um invalidador."
+msgstr "El campo \"%s\" del sello %d no es un invalidante."
+
+msgid "Selecione o corretor"
+msgstr "Seleccione el revisor"
+
+msgid "Autoaplicação do resultado"
+msgstr "Autoaplicación del resultado"
+
+msgid "Anexar Comprovante de Residência - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar comprobante de domicilio - Formatos: (png, jpeg, pdf)"
+
+msgid "as organizações cuja propriedade tenha sido transferida para outro agente não serão encontradas aqui."
+msgstr "las organizaciones cuya propiedad haya sido transferida a otro agente no se encontrarán aquí."
+
+msgid "administradores do seu perfil poderão visualizar e editar os seus dados públicos e pessoais, além de fazer inscrições em seu nome nas oportunidades vinculadas na plataforma e transferir, editar e/ou excluir suas entidades. A administração dos perfis só é possível mediante a autorização do proprietário do perfil. Não delegue essa função a alguém que não confie."
+msgstr "los administradores de su perfil podrán ver y editar sus datos públicos y personales, además de hacer inscripciones en su nombre en las oportunidades vinculadas en la plataforma y transferir, editar o eliminar sus entidades. La administración de perfiles solo es posible con la autorización del propietario del perfil. No delegue esta función en alguien de quien no confíe."
+
+msgid "A seleção de avaliações é inválida."
+msgstr "La selección de evaluaciones no es válida."
+
+msgid "Correção de avaliação reaberta em %s"
+msgstr "Revisión de evaluación reabierta el %s"
+
+msgid "Consulte o formulário da inscrição, revise o parecer do recurso (se liberado) e informe a nota corrigida nos critérios liberados."
+msgstr "Consulte el formulario de la inscripción, revise el dictamen del reclamo (si está habilitado) e indique la nota corregida en los criterios habilitados."
+
+msgid "Os dados inseridos abaixo serão exibidos para todos os usuários da plataforma."
+msgstr "Los datos ingresados a continuación se mostrarán a todos los usuarios de la plataforma."
+
+msgid "A chave do campo em lockedFieldsConfig deve seguir o padrão controllerId.field"
+msgstr "La clave del campo en lockedFieldsConfig debe seguir el patrón controllerId.field"
+
+msgid "O invalidador \"%s\" não existe no selo %d."
+msgstr "El invalidante \"%s\" no existe en el sello %d."
+
+msgid "Você ainda não criou nenhuma organização."
+msgstr "Todavía no creó ninguna organización."
+
+msgid "Dados de contato privado"
+msgstr "Datos de contacto privados"
+
+msgid "Documento-modelo do termo"
+msgstr "Documento modelo del convenio"
+
+msgid "Não foi possível reabrir as avaliações."
+msgstr "No se pudieron reabrir las evaluaciones."
+
+msgid "Gráficos personalizados"
+msgstr "Gráficos personalizados"
+
+msgid "Ao dispensar esta inscrição, a exigência do termo de execução deixa de se aplicar: a pendência é removida e a progressão para as fases seguintes é liberada. A ação fica registrada no histórico da inscrição."
+msgstr "Al no exigir el convenio de ejecución a esta inscripción, la exigencia deja de aplicarse: se elimina la obligación pendiente y se habilita el avance a las fases siguientes. La acción queda registrada en el historial de la inscripción."
+
+msgid "Administração e relações"
+msgstr "Administración y relaciones"
+
+msgid "Arquivos e Regulamento"
+msgstr "Archivos y reglamento"
+
+msgid "Avaliador original"
+msgstr "Evaluador original"
+
+msgid "Envio do termo de execução aberto em %s"
+msgstr "Envío del convenio de ejecución abierto el %s"
+
+msgid "Esta inscrição não pertence a uma fase final com exigência de termo de execução ativa."
+msgstr "Esta inscripción no pertenece a una fase final con exigencia de convenio de ejecución activa."
+
+msgid "Essa pessoa não possui projetos."
+msgstr "Esta persona no tiene proyectos."
+
+msgid "Designações criadas com sucesso."
+msgstr "Designaciones creadas con éxito."
+
+msgid "Escopo de critérios"
+msgstr "Alcance de criterios"
+
+msgid "Pessoas de"
+msgstr "Personas de"
+
+msgid "Corretor inelegível para esta avaliação (CA-3): apenas o dono da avaliação original ou membros da Comissão de Recursos podem ser designados."
+msgstr "Revisor no elegible para esta evaluación (CA-3): solo el dueño de la evaluación original o los miembros de la Comisión de Reclamos pueden ser designados."
+
+msgid "%s selecionada(s)"
+msgstr "%s seleccionada(s)"
+
+msgid "Data de início da oportunidade:"
+msgstr "Fecha de inicio de la oportunidad:"
+
+msgid "(ver menos)"
+msgstr "(ver menos)"
+
+msgid "Corretor"
+msgstr "Revisor"
+
+msgid "A chave do campo em lockedFieldsConfig deve ser uma string não vazia"
+msgstr "La clave del campo en lockedFieldsConfig debe ser un texto no vacío"
+
+msgid "Esse espaço ainda não possui vínculos."
+msgstr "Este espacio todavía no tiene vínculos."
+
+msgid "A criação e o acompanhamento de designações estão temporariamente indisponíveis: a API da entidade de designação (RegistrationAppealReview) ainda não está registrada no backend."
+msgstr "La creación y el seguimiento de designaciones no están disponibles temporalmente: la API de la entidad de designación (RegistrationAppealReview) todavía no está registrada en el backend."
+
+msgid "Não foi possível criar as designações."
+msgstr "No se pudieron crear las designaciones."
+
+msgid "Outra comunidade tradicional"
+msgstr "Otra comunidad tradicional"
+
+msgid "Pessoa com deficiência - Laudo (anexo)"
+msgstr "Persona con discapacidad - Informe (adjunto)"
+
+msgid "O campo será exigido quando"
+msgstr "El campo se exigirá cuando"
+
+msgid "Resultado atual"
+msgstr "Resultado actual"
+
+msgid "Organização criada em:"
+msgstr "Organización creada el:"
+
+msgid "Campo validado"
+msgstr "Campo validado"
+
+msgid "Ocultar datas das fases para o público"
+msgstr "Ocultar las fechas de las fases al público"
+
+msgid "Validade do selo:"
+msgstr "Validez del sello:"
+
+msgid "Isenção"
+msgstr "Pase automático"
+
+msgid "cancelar solicitação"
+msgstr "cancelar solicitud"
+
+msgid "O ID do corretor (correctorUser) é obrigatório."
+msgstr "El ID del revisor (correctorUser) es obligatorio."
+
+msgid "O parâmetro registration (ID da inscrição) é obrigatório."
+msgstr "El parámetro registration (ID de la inscripción) es obligatorio."
+
+msgid "Conexão com o evento"
+msgstr "Conexión con el evento"
+
+msgid "Autoaplicação marcada nas designações selecionadas."
+msgstr "Autoaplicación marcada en las designaciones seleccionadas."
+
+msgid "Publicar resultado final"
+msgstr "Publicar resultado final"
+
+msgid "Prestes a expirar"
+msgstr "Por vencer"
+
+msgid "Currículo"
+msgstr "Currículum"
+
+msgid "Média original (antes das correções de recurso)"
+msgstr "Promedio original (antes de las revisiones de reclamo)"
+
+msgid "Novo prazo individual de envio (data e hora)"
+msgstr "Nuevo plazo individual de envío (fecha y hora)"
+
+msgid "Não existe usuário corretor com o ID %s."
+msgstr "No existe un usuario revisor con el ID %s."
+
+msgid "Campos do formulário visíveis"
+msgstr "Campos del formulario visibles"
+
+msgid "vincular projeto"
+msgstr "vincular proyecto"
+
+msgid "Configuração de selos validadores para isenção de fase"
+msgstr "Configuración de sellos validadores para pase automático de fase"
+
+msgid "método técnico mantém a classificação como aplicação manual do gestor"
+msgstr "el método técnico mantiene la clasificación como aplicación manual del gestor"
+
+msgid "Sem expiração"
+msgstr "Sin vencimiento"
+
+msgid "Enviar correção"
+msgstr "Enviar revisión"
+
+msgid "Campos liberados para correção"
+msgstr "Campos habilitados para revisión"
+
+msgid "Tem certeza que deseja cancelar esta designação? Esta avaliação voltará a ficar disponível para nova designação."
+msgstr "¿Seguro que desea cancelar esta designación? Esta evaluación volverá a estar disponible para una nueva designación."
+
+msgid "Selecione o corretor para salvar esta designação"
+msgstr "Seleccione el revisor para guardar esta designación"
+
+msgid "Informe ao menos um ID de designação no corpo da requisição ({\"ids\": [...]})."
+msgstr "Indique al menos un ID de designación en el cuerpo de la solicitud ({\"ids\": [...]})."
+
+msgid "Essas são organizações criadas por outros agentes e que você administra. Você pode fazer edições e excluir/adicionar novos membros nessas organizações, mas você não pode excluí-las."
+msgstr "Estas son organizaciones creadas por otros agentes y que usted administra. Puede hacer ediciones y eliminar o agregar nuevos miembros en esas organizaciones, pero no puede eliminarlas."
+
+msgid "A seleção contém avaliação fora desta oportunidade ou deste avaliador."
+msgstr "La selección contiene una evaluación que no pertenece a esta oportunidad o a este evaluador."
+
+msgid "Foi aberto o envio do termo de execução assinado da inscrição %s em %s. O envio pode ser feito de %s até %s."
+msgstr "Se abrió el envío del convenio de ejecución firmado de la inscripción %s el %s. El envío puede hacerse del %s al %s."
+
+msgid "Você não administra nenhum outro perfil."
+msgstr "No administra ningún otro perfil."
+
+msgid "Esse espaço não possui oportunidades."
+msgstr "Este espacio no tiene oportunidades."
+
+msgid "Conexões"
+msgstr "Conexiones"
+
+msgid "%s de %s campos"
+msgstr "%s de %s campos"
+
+msgid "Designação cancelada com sucesso."
+msgstr "Designación cancelada con éxito."
+
+msgid "Colaboro desde:"
+msgstr "Colaboro desde:"
+
+msgid "Ao remover a dispensa, a exigência do termo de execução volta a se aplicar a esta inscrição. A ação fica registrada no histórico da inscrição."
+msgstr "Al volver a exigir el convenio, la exigencia del convenio de ejecución vuelve a aplicarse a esta inscripción. La acción queda registrada en el historial de la inscripción."
+
+msgid "Critérios fora do escopo liberado: %s"
+msgstr "Criterios fuera del alcance habilitado: %s"
+
+msgid "O resultado consolidado será aplicado ao status da inscrição quando você enviar a correção"
+msgstr "El resultado consolidado se aplicará al estado de la inscripción cuando envíe la revisión"
+
+msgid "Habilitada"
+msgstr "Habilitada"
+
+msgid "(resultado consolidado autoaplicado no status da inscrição da fase principal)"
+msgstr "(resultado consolidado autoaplicado al estado de la inscripción de la fase principal)"
+
+msgid "A fase está aberta e já possui inscrições enviadas. A configuração de selos validadores não pode mais ser alterada."
+msgstr "La fase está abierta y ya tiene inscripciones enviadas. La configuración de sellos validadores ya no puede modificarse."
+
+msgid "Isento em"
+msgstr "Pase automático el"
+
+msgid "Tipo de correção inválido (%s). Use \"official\" ou \"record\"."
+msgstr "Tipo de revisión no válido (%s). Use \"official\" o \"record\"."
+
+msgid "O prazo final precisa ser uma data futura."
+msgstr "El plazo final debe ser una fecha futura."
+
+msgid "Trocar projeto principal"
+msgstr "Cambiar proyecto principal"
+
+msgid "Campo sem expiração não pode ser marcado como invalidador"
+msgstr "Un campo sin vencimiento no puede marcarse como invalidante"
+
+msgid "Esta avaliação não admite designação de correção: exige fase principal com avaliação configurada e fase de recurso ativa. A Comissão de Recursos amplia os corretores elegíveis; sem comitê cadastrado, apenas o dono da avaliação original pode ser designado."
+msgstr "Esta evaluación no admite designación de revisión: exige una fase principal con evaluación configurada y una fase de reclamo activa. La Comisión de Reclamos amplía los revisores elegibles; sin comité registrado, solo puede designarse al dueño de la evaluación original."
+
+msgid "número identificador:"
+msgstr "número identificador:"
+
+msgid "Data de fim"
+msgstr "Fecha de fin"
+
+msgid "Buscar agente"
+msgstr "Buscar agente"
+
+msgid "O ID da inscrição é obrigatório."
+msgstr "El ID de la inscripción es obligatorio."
+
+msgid "Anexar Passaporte - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar pasaporte - Formatos: (png, jpeg, pdf)"
+
+msgid "Administradores do perfil podem visualizar e editar os dados públicos da oportunidade que administram, além de transferir, editar e/ou excluir a entidade. A administração dos perfis só é possível mediante a autorização do proprietário do perfil."
+msgstr "Los administradores del perfil pueden ver y editar los datos públicos de la oportunidad que administran, además de transferir, editar o eliminar la entidad. La administración de perfiles solo es posible con la autorización del propietario del perfil."
+
+msgid "Não há designações de correção elegíveis à autoaplicação nesta fase de recurso (apenas designações ativas e oficiais são elegíveis)."
+msgstr "No hay designaciones de revisión elegibles para la autoaplicación en esta fase de reclamo (solo las designaciones activas y oficiales son elegibles)."
+
+msgid "Você ainda não adicionou nenhum colaborador neste espaço."
+msgstr "Todavía no agregó ningún colaborador a este espacio."
+
+msgid "Comissão de Recursos"
+msgstr "Comisión de Reclamos"
+
+msgid "Isenção por selos"
+msgstr "Pase automático por sellos"
+
+msgid "Sair desta organização?"
+msgstr "¿Salir de esta organización?"
+
+msgid "Editar título"
+msgstr "Editar título"
+
+msgid "Selecione ao menos um campo para gerar o gráfico."
+msgstr "Seleccione al menos un campo para generar el gráfico."
+
+msgid "Reabrindo..."
+msgstr "Reabriendo..."
+
+msgid "Tipo de espaço:"
+msgstr "Tipo de espacio:"
+
+msgid "Tentar novamente"
+msgstr "Intentar de nuevo"
+
+msgid "Cada selo em \"conditions\" deve ter ao menos um invalidador."
+msgstr "Cada sello en \"conditions\" debe tener al menos un invalidante."
+
+msgid "Explique o que motivou a nova nota. Este texto fica registrado junto à correção."
+msgstr "Explique qué motivó la nueva nota. Este texto queda registrado junto con la revisión."
+
+msgid "O parâmetro opportunity (ID da oportunidade) é inválido."
+msgstr "El parámetro opportunity (ID de la oportunidad) no es válido."
+
+msgid "Convites recebidos"
+msgstr "Invitaciones recibidas"
+
+msgid "Editar vídeo"
+msgstr "Editar video"
+
+msgid "Administradores do perfil podem visualizar e editar os dados públicos do projeto que administram, além de transferir, editar e/ou excluir a entidade. A administração dos perfis só é possível mediante a autorização do proprietário do perfil."
+msgstr "Los administradores del perfil pueden ver y editar los datos públicos del proyecto que administran, además de transferir, editar o eliminar la entidad. La administración de perfiles solo es posible con la autorización del propietario del perfil."
+
+msgid "Informações de apresentação"
+msgstr "Información de presentación"
+
+msgid "Conexão"
+msgstr "Conexión"
+
+msgid "selo expirado"
+msgstr "sello vencido"
+
+msgid "Corretor designado"
+msgstr "Revisor designado"
+
+msgid "Ao desativar a exigência, a configuração do termo de execução (janela de envio, documento-modelo e bloqueio de progressão) será removida. Deseja continuar?"
+msgstr "Al desactivar la exigencia, se eliminará la configuración del convenio de ejecución (ventana de envío, documento modelo y bloqueo de avance). ¿Desea continuar?"
+
+msgid "recusar solicitação"
+msgstr "rechazar solicitud"
+
+msgid "Método de avaliação sem critérios: a correção libera o resultado integral da avaliação."
+msgstr "Método de evaluación sin criterios: la revisión habilita el resultado completo de la evaluación."
+
+msgid "Essas são organizações criadas por você que foram transferidas para outros agentes."
+msgstr "Estas son organizaciones creadas por usted que fueron transferidas a otros agentes."
+
+msgid "Por inscrição"
+msgstr "Por inscripción"
+
+msgid "Não foi possível concluir a ação. Tente novamente."
+msgstr "No se pudo completar la acción. Inténtalo de nuevo."
+
+msgid "Nenhum arquivo anexado. Envie o documento pelo seu perfil de agente."
+msgstr "Ningún archivo adjunto. Envíe el documento desde su perfil de agente."
+
+msgid "Exportar CSV"
+msgstr "Exportar CSV"
+
+msgid "Conexão com o projeto"
+msgstr "Conexión con el proyecto"
+
+msgid "Essa oportunidade não possui selos."
+msgstr "Esta oportunidad no tiene sellos."
+
+msgid "O mesmo corretor poderá revisar e enviar novamente. A nota corrigida atual continua valendo até o novo envio. As demais avaliações não são afetadas."
+msgstr "El mismo revisor podrá volver a revisar y enviar. La nota corregida actual sigue vigente hasta el nuevo envío. Las demás evaluaciones no se ven afectadas."
+
+msgid "Documento-modelo"
+msgstr "Documento modelo"
+
+msgid "O agente destino precisa existir e estar ativo (não pode estar na lixeira, arquivado ou desabilitado)."
+msgstr "El agente de destino debe existir y estar activo (no puede estar en la papelera, archivado ni deshabilitado)."
+
+msgid "%s de %s critérios"
+msgstr "%s de %s criterios"
+
+msgid "Resultado preliminar publicado com sucesso"
+msgstr "Resultado preliminar publicado con éxito"
+
+msgid "Exibir parecer da Comissão de Recursos para o corretor"
+msgstr "Mostrar al revisor el dictamen de la Comisión de Reclamos"
+
+msgid "Convites que você enviou para outras pessoas administrarem o seu perfil. A administração só começa após o aceite. Não delegue essa função a alguém que não confie."
+msgstr "Invitaciones que envió a otras personas para que administren su perfil. La administración solo comienza después de que acepten. No delegue esta función en alguien de quien no confíe."
+
+msgid "ver detalhes"
+msgstr "ver detalles"
+
+msgid "Resultado corrigido"
+msgstr "Resultado corregido"
+
+msgid "Modo de listagem"
+msgstr "Modo de listado"
+
+msgid "avaliação selecionada de"
+msgstr "evaluación seleccionada de"
+
+msgid "Correção enviada com sucesso"
+msgstr "Revisión enviada con éxito"
+
+msgid "Avaliação original"
+msgstr "Evaluación original"
+
+msgid "Campos marcados com * são de preenchimento obrigatório."
+msgstr "Los campos marcados con * son de completado obligatorio."
+
+msgid "Nome do avaliador original: oculto"
+msgstr "Nombre del evaluador original: oculto"
+
+msgid "Certidão de Regularidade Trabalhista"
+msgstr "Certificado de regularidad laboral"
+
+msgid "URL do link"
+msgstr "URL del enlace"
+
+msgid "A designação de corretores exige uma fase de avaliação técnica com fase de recurso ativa e comissão configurada."
+msgstr "La designación de revisores exige una fase de evaluación técnica con fase de reclamo activa y comisión configurada."
+
+msgid "Pessoas"
+msgstr "Personas"
+
+msgid "Tem certeza que deseja despublicar o resultado preliminar?"
+msgstr "¿Seguro que desea despublicar el resultado preliminar?"
+
+msgid "Inscrição:"
+msgstr "Inscripción:"
+
+msgid "Atenção: alguns campos validados por selos expiram em breve"
+msgstr "Atención: algunos campos validados por sellos vencen pronto"
+
+msgid "Abrir seleção em lote para marcar autoaplicação nas designações de correção"
+msgstr "Abrir selección en lote para marcar la autoaplicación en las designaciones de revisión"
+
+msgid "Nenhuma solicitação enviada pendente."
+msgstr "Ninguna solicitud enviada pendiente."
+
+msgid "Para:"
+msgstr "Para:"
+
+msgid "Nenhuma designação ativa de correção para esta avaliação"
+msgstr "Ninguna designación activa de revisión para esta evaluación"
+
+msgid "Acessar inscrição"
+msgstr "Acceder a la inscripción"
+
+msgid "Sem prazo: o corretor pode corrigir a qualquer momento."
+msgstr "Sin plazo: el revisor puede enviar su revisión en cualquier momento."
+
+msgid "AVALIADOR ORIGINAL"
+msgstr "EVALUADOR ORIGINAL"
+
+msgid "Observações do campo"
+msgstr "Observaciones del campo"
+
+msgid "Nenhum convite pendente. Os convites também podem ser aceitos ou recusados pelas notificações da plataforma."
+msgstr "Ninguna invitación pendiente. Las invitaciones también pueden aceptarse o rechazarse desde las notificaciones de la plataforma."
+
+msgid "Validade do selo deve ser um número inteiro maior ou igual a zero."
+msgstr "La validez del sello debe ser un número entero mayor o igual a cero."
+
+msgid "Sem permissão para aplicar a correção"
+msgstr "Sin permiso para aplicar la revisión"
+
+msgid "Essas são organizações criadas por outros agentes e que você participa."
+msgstr "Estas son organizaciones creadas por otros agentes en las que participa."
+
+msgid "Você ainda não adicionou nenhum colaborador na organização."
+msgstr "Todavía no agregó ningún colaborador a la organización."
+
+msgid "Prazo individual vigente:"
+msgstr "Plazo individual vigente:"
+
+msgid "Dados do endereço"
+msgstr "Datos del domicilio"
+
+msgid "Já designado"
+msgstr "Ya designado"
+
+msgid "Informe a data e hora de fechamento da janela de envio do termo."
+msgstr "Indique la fecha y hora de cierre de la ventana de envío del convenio."
+
+msgid "Novo gráfico"
+msgstr "Nuevo gráfico"
+
+msgid "Não foi possível salvar a configuração de selos validadores."
+msgstr "No se pudo guardar la configuración de sellos validadores."
+
+msgid "ver documento"
+msgstr "ver documento"
+
+msgid "Nenhum convite recebido pendente."
+msgstr "Ninguna invitación recibida pendiente."
+
+msgid "Termo de execução:"
+msgstr "Convenio de ejecución:"
+
+msgid "O prazo para envio do termo de execução da inscrição %s em %s foi prorrogado. Novo prazo: %s."
+msgstr "Se prorrogó el plazo para enviar el convenio de ejecución de la inscripción %s el %s. Nuevo plazo: %s."
+
+msgid "Não isentos"
+msgstr "Sin pase automático"
+
+msgid "Tipo da oportunidade"
+msgstr "Tipo de oportunidad"
+
+msgid "Gerenciar pessoas"
+msgstr "Gestionar personas"
+
+msgid "Antes de publicar o resultado final, verifique cuidadosamente se todas as inscrições foram avaliadas e aplicadas."
+msgstr "Antes de publicar el resultado final, verifique con cuidado que todas las inscripciones hayan sido evaluadas y aplicadas."
+
+msgid "Novo prazo final"
+msgstr "Nuevo plazo final"
+
+msgid "Com essa ação o resultado <strong>preliminar</strong> da fase ficará público, sem aplicar os selos."
+msgstr "Con esta acción el resultado <strong>preliminar</strong> de la fase pasará a ser público, sin aplicar los sellos."
+
+msgid "Faça com que um campo invalidador só seja exigido quando o proponente preencher determinado campo do formulário. Quando a condição não se aplica, o invalidador é relevado."
+msgstr "Haz que un campo invalidante solo se exija cuando el postulante complete determinado campo del formulario. Cuando la condición no se aplica, se exime el invalidante."
+
+msgid "Subprojetos de"
+msgstr "Subproyectos de"
+
+msgid "Cada invalidador deve ter ao menos uma cláusula em \"clauses\"."
+msgstr "Cada invalidante debe tener al menos una cláusula en \"clauses\"."
+
+msgid "Criador do selo:"
+msgstr "Creador del sello:"
+
+msgid "O campo originalEvaluation identifica a avaliação original e não pode ser alterado. Crie uma nova designação."
+msgstr "El campo originalEvaluation identifica la evaluación original y no puede modificarse. Cree una nueva designación."
+
+msgid "A correção da avaliação da inscrição %s em %s foi enviada pelo corretor %s."
+msgstr "La revisión de la evaluación de la inscripción %s en %s fue enviada por el revisor %s."
+
+msgid "Remover condição"
+msgstr "Quitar condición"
+
+msgid "Pontuação total"
+msgstr "Puntuación total"
+
+msgid "A seleção contém avaliação que não está enviada. Atualize a lista e tente novamente."
+msgstr "La selección contiene una evaluación que no está enviada. Actualice la lista e inténtelo de nuevo."
+
+msgid "O campo \"conditions\" deve ser um objeto."
+msgstr "El campo \"conditions\" debe ser un objeto."
+
+msgid "Já existe uma designação ativa para esta avaliação. Conclua ou cancele essa designação antes de reabrir a correção enviada."
+msgstr "Ya existe una designación activa para esta evaluación. Concluya o cancele esa designación antes de reabrir la revisión enviada."
+
+msgid "Comprovante de RG"
+msgstr "Comprobante de documento (RG)"
+
+msgid "Este campo é invalidador?"
+msgstr "¿Este campo es invalidante?"
+
+msgid "Avaliador original:"
+msgstr "Evaluador original:"
+
+msgid "Remover vínculo"
+msgstr "Quitar vínculo"
+
+msgid "excluir agente"
+msgstr "eliminar agente"
+
+msgid "Resultado final despublicado com sucesso"
+msgstr "Resultado final despublicado con éxito"
+
+msgid "Último envio em"
+msgstr "Último envío el"
+
+msgid "Subespaço"
+msgstr "Subespacio"
+
+msgid "Valores aceitos (basta um)"
+msgstr "Valores aceptados (basta uno)"
+
+msgid "Antes de publicar o resultado preliminar, verifique cuidadosamente se todas as inscrições foram avaliadas e aplicadas."
+msgstr "Antes de publicar el resultado preliminar, verifique con cuidado que todas las inscripciones hayan sido evaluadas y aplicadas."
+
+msgid "Não existe avaliação com o ID %s."
+msgstr "No existe una evaluación con el ID %s."
+
+msgid "Remover selo"
+msgstr "Quitar sello"
+
+msgid "Selo sensível/LGPD (oculto para o público)"
+msgstr "Sello sensible/LGPD (oculto para el público)"
+
+msgid "Excluir vídeo"
+msgstr "Eliminar video"
+
+msgid "Tem certeza que deseja despublicar o resultado final?"
+msgstr "¿Seguro que desea despublicar el resultado final?"
+
+msgid "A janela de envio do termo de execução ainda não abriu. O envio poderá ser feito a partir de %s."
+msgstr "La ventana de envío del convenio de ejecución todavía no se abrió. El envío podrá hacerse a partir del %s."
+
+msgid "Deseja publicar o resultado do recurso?"
+msgstr "¿Desea publicar el resultado del reclamo?"
+
+msgid "Nota original"
+msgstr "Nota original"
+
+msgid "Função(õs) na cultura"
+msgstr "Función(es) en la cultura"
+
+msgid "Vínculos aguardando avaliação"
+msgstr "Vínculos a la espera de evaluación"
+
+msgid "Proprietário(a) desde:"
+msgstr "Propietario/a desde:"
+
+msgid "Data, hora e local"
+msgstr "Fecha, hora y lugar"
+
+msgid "Não foi possível enviar o arquivo. Tente novamente."
+msgstr "No se pudo enviar el archivo. Inténtalo de nuevo."
+
+msgid "Prazo individual salvo com sucesso."
+msgstr "Plazo individual guardado con éxito."
+
+msgid "Status do Selo"
+msgstr "Estado del sello"
+
+msgid "Mês(es)"
+msgstr "Mes(es)"
+
+msgid "Isento"
+msgstr "Con pase automático"
+
+msgid "Despublicar resultado final"
+msgstr "Despublicar resultado final"
+
+msgid "Editar link"
+msgstr "Editar enlace"
+
+msgid "Confirmar envio"
+msgstr "Confirmar envío"
+
+msgid "Habilitar avaliação automática por selos nesta fase"
+msgstr "Habilitar la evaluación automática por sellos en esta fase"
+
+msgid "Snapshot da isenção por selos"
+msgstr "Instantánea del pase automático por sellos"
+
+msgid "Termo de execução enviado com sucesso."
+msgstr "Convenio de ejecución enviado con éxito."
+
+msgid "Selecione ao menos um campo do formulário"
+msgstr "Seleccione al menos un campo del formulario"
+
+msgid "Informações Públicas"
+msgstr "Información pública"
+
+msgid "Correção do resultado"
+msgstr "Revisión del resultado"
+
+msgid "Inabilitada"
+msgstr "Inhabilitada"
+
+msgid "O nome do selo deve ter entre 1 e 255 caracteres"
+msgstr "El nombre del sello debe tener entre 1 y 255 caracteres"
+
+msgid "Selo %d não encontrado."
+msgstr "Sello %d no encontrado."
+
+msgid "Tipo de projeto:"
+msgstr "Tipo de proyecto:"
+
+msgid "Correção de avaliação (recurso)"
+msgstr "Revisión de evaluación (reclamo)"
+
+msgid "ATENÇÃO: Para ser habilitado, o proponente pode não atender até {count} critérios"
+msgstr "ATENCIÓN: Para ser habilitado, el postulante puede no cumplir hasta {count} criterios"
+
+msgid "Parecer da correção (adendo)"
+msgstr "Dictamen de la revisión (adenda)"
+
+msgid "Selo atribuído por:"
+msgstr "Sello otorgado por:"
+
+msgid "Remover administrador?"
+msgstr "¿Quitar administrador?"
+
+msgid "Ver termo de execução"
+msgstr "Ver convenio de ejecución"
+
+msgid "Não foi possível carregar as designações de correção."
+msgstr "No se pudieron cargar las designaciones de revisión."
+
+msgid "Corpo da requisição inválido: esperado objeto com os campos da designação."
+msgstr "Cuerpo de la solicitud no válido: se esperaba un objeto con los campos de la designación."
+
+msgid "Resultado preliminar das inscrições publicado"
+msgstr "Resultado preliminar de las inscripciones publicado"
+
+msgid "Designar correção"
+msgstr "Designar revisión"
+
+msgid "Descrição do Link"
+msgstr "Descripción del enlace"
+
+msgid "ver arquivo"
+msgstr "ver archivo"
+
+msgid "Não foi possível marcar a autoaplicação nas designações selecionadas."
+msgstr "No se pudo marcar la autoaplicación en las designaciones seleccionadas."
+
+msgid "Deseja remover o selo {name}?"
+msgstr "¿Desea quitar el sello {name}?"
+
+msgid "Proprietário(a)"
+msgstr "Propietario/a"
+
+msgid "Isenção ativa"
+msgstr "Pase automático activo"
+
+msgid "ao administrar o perfil de outra pessoa você poderá visualizar e editar os dados públicos e pessoais desse agente, além de fazer inscrições em seu nome nas oportunidades vinculadas na plataforma e transferir, editar e/ou excluir suas entidades."
+msgstr "al administrar el perfil de otra persona podrá ver y editar los datos públicos y personales de ese agente, además de hacer inscripciones en su nombre en las oportunidades vinculadas en la plataforma y transferir, editar o eliminar sus entidades."
+
+msgid "O campo \"values\" da cláusula deve ser um array não vazio."
+msgstr "El campo \"values\" de la cláusula debe ser un arreglo no vacío."
+
+msgid "Remover prazo"
+msgstr "Quitar plazo"
+
+msgid "Rascunho salvo com sucesso"
+msgstr "Borrador guardado con éxito"
+
+msgid "que deseja reabrir."
+msgstr "que desea reabrir."
+
+msgid "Campos que faltam"
+msgstr "Campos que faltan"
+
+msgid "Despublicar resultado preliminar"
+msgstr "Despublicar resultado preliminar"
+
+msgid "O status selecionado não está habilitado na configuração de status da fase"
+msgstr "El estado seleccionado no está habilitado en la configuración de estados de la fase"
+
+msgid "Passaporte - Número"
+msgstr "Pasaporte - Número"
+
+msgid "designação inexistente"
+msgstr "designación inexistente"
+
+msgid "Data de recebimento do selo:"
+msgstr "Fecha de recepción del sello:"
+
+msgid "Reabrir selecionada"
+msgstr "Reabrir seleccionada"
+
+msgid "Não foi possível alterar o prazo."
+msgstr "No se pudo modificar el plazo."
+
+msgid "Administradores do perfil"
+msgstr "Administradores del perfil"
+
+msgid "Telefone público (com DDD)"
+msgstr "Teléfono público (con prefijo)"
+
+msgid "Agentes coletivos de"
+msgstr "Agentes colectivos de"
+
+msgid "<strong>O resultado da fase de recurso ainda não foi publicado.</strong> Ao publicar o resultado final, as notas alteradas por correções de recurso ficarão visíveis ao proponente, mas a resposta do recurso (deferimento e parecer) continuará oculta até que o resultado seja publicado na seção \"Resposta do recurso\"."
+msgstr "<strong>El resultado de la fase de reclamo todavía no fue publicado.</strong> Al publicar el resultado final, las notas modificadas por revisiones de reclamo serán visibles para el postulante, pero la respuesta al reclamo (aprobación y dictamen) seguirá oculta hasta que el resultado se publique en la sección «Respuesta al reclamo»."
+
+msgid "Busque e selecione os selos validadores"
+msgstr "Busque y seleccione los sellos validadores"
+
+msgid "Administradores do meu perfil"
+msgstr "Administradores de mi perfil"
+
+msgid "A descrição curta deve ter entre 1 e 400 caracteres"
+msgstr "La descripción corta debe tener entre 1 y 400 caracteres"
+
+msgid "Com essa ação o resultado final da fase ficará público e os selos serão aplicados às inscrições selecionadas."
+msgstr "Con esta acción el resultado final de la fase pasará a ser público y se aplicarán los sellos a las inscripciones seleccionadas."
+
+msgid "Administrador(a)"
+msgstr "Administrador/a"
+
+msgid "Essas são organizações para as quais você foi convidado para participar ou administrar."
+msgstr "Estas son organizaciones a las que fue invitado/a a participar o a administrar."
+
+msgid "Colaboradores"
+msgstr "Colaboradores"
+
+msgid "Você não administra nenhuma organização."
+msgstr "No administra ninguna organización."
+
+msgid "Condicionar"
+msgstr "Condicionar"
+
+msgid "releasedScope inválido: esperado objeto JSON."
+msgstr "releasedScope no válido: se esperaba un objeto JSON."
+
+msgid "Reabrir todas"
+msgstr "Reabrir todas"
+
+msgid "Organização transferida em:"
+msgstr "Organización transferida el:"
+
+msgid "Acessar correção"
+msgstr "Acceder a la revisión"
+
+msgid "Remover dispensa do termo de execução"
+msgstr "Volver a exigir el convenio de ejecución"
+
+msgid "Essa pessoa não possui organizações."
+msgstr "Esta persona no tiene organizaciones."
+
+msgid "Capacidade do espaço"
+msgstr "Capacidad del espacio"
+
+msgid "Copiar link"
+msgstr "Copiar enlace"
+
+msgid "Autoaplicar o resultado ao enviar a correção"
+msgstr "Autoaplicar el resultado al enviar la revisión"
+
+msgid "Administro"
+msgstr "Administro"
+
+msgid "Resultado original (antes das correções de recurso)"
+msgstr "Resultado original (antes de las revisiones de reclamo)"
+
+msgid "Deficiência(s)"
+msgstr "Discapacidad(es)"
+
+msgid "O prazo para envio do termo de execução da inscrição %s em %s vence em %s. Envie o termo assinado para não perder o prazo."
+msgstr "El plazo para enviar el convenio de ejecución de la inscripción %s el %s vence el %s. Envíe el convenio firmado para no perder el plazo."
+
+msgid "Carregando avaliações..."
+msgstr "Cargando evaluaciones..."
+
+msgid "Correções designadas"
+msgstr "Revisiones designadas"
+
+msgid "excluir vínculo"
+msgstr "eliminar vínculo"
+
+msgid "Deseja publicar o resultado preliminar?"
+msgstr "¿Desea publicar el resultado preliminar?"
+
+msgid "Comunidades tradicionais - Comprovação (anexo)"
+msgstr "Comunidades tradicionales - Comprobante (adjunto)"
+
+msgid "Comprovante de CNH"
+msgstr "Comprobante de licencia de conducir (CNH)"
+
+msgid "Prazo do termo de execução perto do fim em %s"
+msgstr "Plazo del convenio de ejecución cerca de vencer el %s"
+
+msgid "tipo de correção \"somente registro\" nunca autoaplica"
+msgstr "el tipo de revisión «solo registro» nunca se autoaplica"
+
+msgid "Prazo"
+msgstr "Plazo"
+
+msgid "Excluir este vínculo?"
+msgstr "¿Eliminar este vínculo?"
+
+msgid "A correção desta avaliação deve ser feita pelos critérios e campos liberados na designação."
+msgstr "La revisión de esta evaluación debe hacerse con los criterios y campos habilitados en la designación."
+
+msgid "Snapshot do resultado preliminar (publicação em dois estágios)"
+msgstr "Instantánea del resultado preliminar (publicación en dos etapas)"
+
+msgid "Fase não encontrada."
+msgstr "Fase no encontrada."
+
+msgid "avaliador original"
+msgstr "evaluador original"
+
+msgid "Campo invalidador"
+msgstr "Campo invalidante"
+
+msgid "O período de inscrições começará a partir do dia <strong>{startAt}</strong> às <strong>{startHour}</strong>"
+msgstr "El período de inscripciones comenzará el día <strong>{startAt}</strong> a las <strong>{startHour}</strong>"
+
+msgid "Parecer do recurso: oculto"
+msgstr "Dictamen del reclamo: oculto"
+
+msgid "Capacidade e acessibilidade"
+msgstr "Capacidad y accesibilidad"
+
+msgid "O campo %s é derivado da avaliação original e não pode ser alterado."
+msgstr "El campo %s se deriva de la evaluación original y no puede modificarse."
+
+msgid "Selecione o agente ativo que passará a ser o proponente desta inscrição (incluindo todas as fases com o mesmo número)."
+msgstr "Seleccione el agente activo que pasará a ser el postulante de esta inscripción (incluidas todas las fases con el mismo número)."
+
+msgid "Prazo para envio"
+msgstr "Plazo de envío"
+
+msgid "Comprovante de Passaporte"
+msgstr "Comprobante de pasaporte"
+
+msgid "Subespaços de"
+msgstr "Subespacios de"
+
+msgid "Áreas de Interesse:"
+msgstr "Áreas de interés:"
+
+msgid "Arquivos, links e galerias"
+msgstr "Archivos, enlaces y galerías"
+
+msgid "Com essa ação o resultado do recurso ficará público e os selos serão aplicados às inscrições selecionadas."
+msgstr "Con esta acción el resultado del reclamo pasará a ser público y se aplicarán los sellos a las inscripciones seleccionadas."
+
+msgid "Publicar resultado do recurso"
+msgstr "Publicar resultado del reclamo"
+
+msgid "Esse evento não possui selos."
+msgstr "Este evento no tiene sellos."
+
+msgid "Ano(s)"
+msgstr "Año(s)"
+
+msgid "Condicionalidade de invalidadores"
+msgstr "Condicionalidad de invalidantes"
+
+msgid "Este campo tem prazo de validade?"
+msgstr "¿Este campo tiene plazo de validez?"
+
+msgid "Oportunidade não encontrada."
+msgstr "Oportunidad no encontrada."
+
+msgid "Fotos"
+msgstr "Fotos"
+
+msgid "Prazo atual:"
+msgstr "Plazo actual:"
+
+msgid "Selecione as avaliações enviadas de"
+msgstr "Seleccione las evaluaciones enviadas de"
+
+msgid "Link (URL)"
+msgstr "Enlace (URL)"
+
+msgid "Agente principal vinculado à lixeira"
+msgstr "Agente principal vinculado en la papelera"
+
+msgid "Selecione o novo corretor"
+msgstr "Seleccione el nuevo revisor"
+
+msgid "Espaço vinculado"
+msgstr "Espacio vinculado"
+
+msgid "Sua correção da avaliação da inscrição %s em %s foi aplicada e enviada."
+msgstr "Su revisión de la evaluación de la inscripción %s en %s fue aplicada y enviada."
+
+msgid "Documentos e Certidões"
+msgstr "Documentos y certificados"
+
+msgid "Selos selecionados"
+msgstr "Sellos seleccionados"
+
+msgid "Fechamento da janela de envio do termo"
+msgstr "Cierre de la ventana de envío del convenio"
+
+msgid "Resultado do recurso publicado com sucesso e selos aplicados"
+msgstr "Resultado del reclamo publicado con éxito y sellos aplicados"
+
+msgid "Dados da correção são obrigatórios."
+msgstr "Los datos de la revisión son obligatorios."
+
+msgid "Condicionado"
+msgstr "Condicionado"
+
+msgid "Informe o novo prazo (endsAt) ou null para remover o prazo."
+msgstr "Indique el nuevo plazo (endsAt) o null para quitar el plazo."
+
+msgid "Dados organizacionais"
+msgstr "Datos organizacionales"
+
+msgid "A autoaplicação não pode ser alterada em correção já enviada. Reabra a correção para gestionar o flag."
+msgstr "La autoaplicación no puede modificarse en una revisión ya enviada. Reabra la revisión para gestionar la marca."
+
+msgid "Autoaplicar nas designações de correção"
+msgstr "Autoaplicar en las designaciones de revisión"
+
+msgid "cancelar convite"
+msgstr "cancelar invitación"
+
+msgid "Marcar autoaplicação nas selecionadas"
+msgstr "Marcar autoaplicación en las seleccionadas"
+
+msgid "Corrigir"
+msgstr "Revisar"
+
+msgid "Prazo global da fase:"
+msgstr "Plazo global de la fase:"
+
+msgid "Carregando designações..."
+msgstr "Cargando designaciones..."
+
+msgid "dispensadas automaticamente por selos"
+msgstr "pasaron automáticamente por sellos"
+
+msgid "Comprovação de Comunidade Tradicional"
+msgstr "Comprobante de comunidad tradicional"
+
+msgid "Solicitações de outros espaços para se vincularem a este. Você pode aceitar ou recusar."
+msgstr "Solicitudes de otros espacios para vincularse a este. Puede aceptarlas o rechazarlas."
+
+msgid "sair da organização"
+msgstr "salir de la organización"
+
+msgid "Comprovante de CPF"
+msgstr "Comprobante de CPF"
+
+msgid "Reabrir"
+msgstr "Reabrir"
+
+msgid "Resultado preliminar:"
+msgstr "Resultado preliminar:"
+
+msgid "O campo %s do selo %s expirou em %s."
+msgstr "El campo %s del sello %s venció el %s."
+
+msgid "Prazo individual removido. Volta a vigorar o prazo global da fase."
+msgstr "Plazo individual quitado. Vuelve a regir el plazo global de la fase."
+
+msgid "Cancelar designação"
+msgstr "Cancelar designación"
+
+msgid "Anexar Certidão de Prestação de Contas - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar certificado de rendición de cuentas - Formatos: (png, jpeg, pdf)"
+
+msgid "Resultado final:"
+msgstr "Resultado final:"
+
+msgid "Reaberto"
+msgstr "Reabierto"
+
+msgid "O proprietário da organização pode adicionar novos administradores e colaboradores a ela. Além disso, pode editar, arquivar e excluir a organização, além de transferi-la para outro agente (transferir propriedade)."
+msgstr "El propietario de la organización puede agregar nuevos administradores y colaboradores. Además, puede editar, archivar y eliminar la organización, y transferirla a otro agente (transferir propiedad)."
+
+msgid "Comprovação de Raça/Cor"
+msgstr "Comprobante de raza/color"
+
+msgid "Não foi possível substituir o corretor."
+msgstr "No se pudo reemplazar al revisor."
+
+msgid "Não há termos de execução enviados nesta fase."
+msgstr "No hay convenios de ejecución enviados en esta fase."
+
+msgid "todos os campos liberados"
+msgstr "todos los campos habilitados"
+
+msgid "Anexar Comprovante de Vínculo Territorial - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar comprobante de vínculo territorial - Formatos: (png, jpeg, pdf)"
+
+msgid "Convites enviados"
+msgstr "Invitaciones enviadas"
+
+msgid "não expira"
+msgstr "no vence"
+
+msgid "Colaborador"
+msgstr "Colaborador/a"
+
+msgid "Os documentos registrados no perfil do agente cultural podem ser utilizados no processo de inscrição em oportunidades."
+msgstr "Los documentos registrados en el perfil del agente cultural pueden utilizarse en el proceso de inscripción a oportunidades."
+
+msgid "Convites de outros agentes para você administrar os perfis deles. Não divulgue dados pessoais do agente que lhe deu a função de administrador."
+msgstr "Invitaciones de otros agentes para que administre sus perfiles. No divulgue datos personales del agente que le asignó el rol de administrador."
+
+msgid "Despublicar resultado do recurso"
+msgstr "Despublicar resultado del reclamo"
+
+msgid "transferir propriedade"
+msgstr "transferir propiedad"
+
+msgid "A exigência do termo de execução não se aplica a esta inscrição (somente inscrições selecionadas e não dispensadas)."
+msgstr "La exigencia del convenio de ejecución no se aplica a esta inscripción (solo a inscripciones seleccionadas y con exigencia vigente)."
+
+msgid "Esta inscrição não está dispensada da exigência do termo de execução."
+msgstr "A esta inscripción se le exige el convenio de ejecución."
+
+msgid "Dispensar da exigência do termo de execução"
+msgstr "No exigir el convenio de ejecución"
+
+msgid "Todas as designações elegíveis já estão com a autoaplicação marcada. Para desmarcar, use o modal de designação enquanto a correção não foi enviada."
+msgstr "Todas las designaciones elegibles ya tienen la autoaplicación marcada. Para desmarcar, use el modal de designación mientras la revisión no haya sido enviada."
+
+msgid "O corretor poderá corrigir até"
+msgstr "El revisor podrá enviar su revisión hasta"
+
+msgid "Não divulgue dados pessoais do agente que lhe deu a função de administrador, e não realize ações na plataforma que não foram expressamente permitidas por esse agente."
+msgstr "No divulgue datos personales del agente que le asignó el rol de administrador y no realice en la plataforma acciones que ese agente no haya permitido expresamente."
+
+msgid "Este projeto não está vinculado a um projeto principal."
+msgstr "Este proyecto no está vinculado a un proyecto principal."
+
+msgid "Número do passaporte"
+msgstr "Número de pasaporte"
+
+msgid "Não foi possível remover os selos validadores. Tente novamente."
+msgstr "No se pudieron quitar los sellos validadores. Inténtalo de nuevo."
+
+msgid "Termo de execução enviado."
+msgstr "Convenio de ejecución enviado."
+
+msgid "Você não tem correções de avaliação designadas."
+msgstr "No tiene revisiones de evaluación designadas."
+
+msgid "Isentos"
+msgstr "Con pase automático"
+
+msgid "Substituir corretor"
+msgstr "Reemplazar revisor"
+
+msgid "Anexe o termo de execução assinado em PDF. Apenas um arquivo é aceito; um novo envio substitui o anterior."
+msgstr "Adjunte el convenio de ejecución firmado en PDF. Solo se acepta un archivo; un nuevo envío reemplaza al anterior."
+
+msgid "Não existe fase de recurso para esta oportunidade."
+msgstr "No existe una fase de reclamo para esta oportunidad."
+
+msgid "Diferença"
+msgstr "Diferencia"
+
+msgid "Salvar designações"
+msgstr "Guardar designaciones"
+
+msgid "Somente visualização: a fase já possui inscrições enviadas e a condicionalidade não pode ser alterada."
+msgstr "Solo visualización: la fase ya tiene inscripciones enviadas y la condicionalidad no puede modificarse."
+
+msgid "O id do agente destino é obrigatório."
+msgstr "El id del agente de destino es obligatorio."
+
+msgid "Chaves inválidas em lockedFieldsConfig: "
+msgstr "Claves no válidas en lockedFieldsConfig: "
+
+msgid "Essa pessoa não possui selos."
+msgstr "Esta persona no tiene sellos."
+
+msgid "O prazo atual já terminou: defina um novo prazo ou marque \"Reabrir sem prazo\"."
+msgstr "El plazo actual ya terminó: defina un nuevo plazo o marque «Reabrir sin plazo»."
+
+msgid "Vínculos a serem avaliados"
+msgstr "Vínculos por evaluar"
+
+msgid "Administradores do perfil podem visualizar e editar os dados públicos do evento que administram, além de transferir, editar e/ou excluir a entidade. A administração dos perfis só é possível mediante a autorização do proprietário do perfil."
+msgstr "Los administradores del perfil pueden ver y editar los datos públicos del evento que administran, además de transferir, editar o eliminar la entidad. La administración de perfiles solo es posible con la autorización del propietario del perfil."
+
+msgid "Este evento não está vinculado a um projeto."
+msgstr "Este evento no está vinculado a un proyecto."
+
+msgid "Campos invalidadores tornam o selo inteiro inválido se expirarem, mesmo que os demais campos estejam dentro do prazo."
+msgstr "Los campos invalidantes hacen inválido todo el sello si vencen, aunque los demás campos estén dentro del plazo."
+
+msgid "Espaços vinculados"
+msgstr "Espacios vinculados"
+
+msgid "Selecione abaixo os campos que devem ser bloqueados e configure a validade por campo."
+msgstr "Seleccione a continuación los campos que deben bloquearse y configure la validez por campo."
+
+msgid "Nome do avaliador original: visível"
+msgstr "Nombre del evaluador original: visible"
+
+msgid "Designada"
+msgstr "Designada"
+
+msgid "Sim, remover dispensa"
+msgstr "Sí, volver a exigir"
+
+msgid "Esta inscrição está com o termo de execução pendente. Envie o termo assinado (ou aguarde a dispensa do gestor) para dar entrada no pedido de execução."
+msgstr "Esta inscripción tiene el convenio de ejecución pendiente. Envíe el convenio firmado (o espere a que el gestor deje de exigirlo) para dar entrada a la solicitud de ejecución."
+
+msgid "Não foi possível alterar a autoaplicação."
+msgstr "No se pudo modificar la autoaplicación."
+
+msgid "Localização não informada"
+msgstr "Ubicación no informada"
+
+msgid "Anexar Currículo - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar currículum - Formatos: (png, jpeg, pdf)"
+
+msgid "Não existe oportunidade com o ID %s."
+msgstr "No existe una oportunidad con el ID %s."
+
+msgid "Autoaplicação marcada em %s designação(ões)."
+msgstr "Autoaplicación marcada en %s designación(es)."
+
+msgid "Correção de recurso (tipo %s) pelo usuário %s no slot de avaliação #%s (avaliador original #%s)."
+msgstr "Revisión de reclamo (tipo %s) por el usuario %s en el espacio de evaluación #%s (evaluador original #%s)."
+
+msgid "assignmentId é obrigatório"
+msgstr "assignmentId es obligatorio"
+
+msgid "sem designação"
+msgstr "sin designación"
+
+msgid "Comprovante de Vínculo Territorial"
+msgstr "Comprobante de vínculo territorial"
+
+msgid "Sem prazo definido"
+msgstr "Sin plazo definido"
+
+msgid "sem prazo definido"
+msgstr "sin plazo definido"
+
+msgid "Trocar agente vinculado"
+msgstr "Cambiar agente vinculado"
+
+msgid "Certidão de Regularidade Fiscal"
+msgstr "Certificado de regularidad fiscal"
+
+msgid "Baixar todos os termos de execução enviados nesta fase (ZIP)"
+msgstr "Descargar todos los convenios de ejecución enviados en esta fase (ZIP)"
+
+msgid "Público"
+msgstr "Público"
+
+msgid "Selecione ao menos uma designação para marcar a autoaplicação."
+msgstr "Seleccione al menos una designación para marcar la autoaplicación."
+
+msgid "Formulário da inscrição"
+msgstr "Formulario de la inscripción"
+
+msgid "{months} meses (até {date})"
+msgstr "{months} meses (hasta el {date})"
+
+msgid "AUTOAPLICAÇÃO DO RESULTADO"
+msgstr "AUTOAPLICACIÓN DEL RESULTADO"
+
+msgid "Sou proprietário(a)"
+msgstr "Soy propietario/a"
+
+msgid "Comprovante de Residência"
+msgstr "Comprobante de domicilio"
+
+msgid "O proponente só será isento se TODOS os selos estiverem totalmente válidos (fully_valid). Selos parcialmente válidos ou pendentes NÃO contam."
+msgstr "El postulante solo pasará automáticamente si TODOS los sellos están totalmente válidos (fully_valid). Los sellos parcialmente válidos o pendientes NO cuentan."
+
+msgid "Visualizar por:"
+msgstr "Ver por:"
+
+msgid "Status corrigido"
+msgstr "Estado corregido"
+
+msgid "excluir grupo"
+msgstr "eliminar grupo"
+
+msgid "(agente indisponível)"
+msgstr "(agente no disponible)"
+
+msgid "Não foi possível identificar o agente proponente para verificar os selos."
+msgstr "No se pudo identificar al agente postulante para verificar los sellos."
+
+msgid "Parâmetros inválidos para listar as avaliações enviadas."
+msgstr "Parámetros no válidos para listar las evaluaciones enviadas."
+
+msgid "Descrição longa"
+msgstr "Descripción larga"
+
+msgid "Você foi designado(a) corretor(a) em %s"
+msgstr "Fue designado/a revisor/a el %s"
+
+msgid "A correção da avaliação da inscrição %s em %s foi reaberta pela gestão. Revise e envie novamente. Prazo para correção: %s."
+msgstr "La gestión reabrió la revisión de la evaluación de la inscripción %s en %s. Revísela y envíela de nuevo. Plazo para la revisión: %s."
+
+msgid "A descrição longa deve ser um texto"
+msgstr "La descripción larga debe ser un texto"
+
+msgid "Confirmar troca"
+msgstr "Confirmar cambio"
+
+msgid "Não foi possível reabrir a correção."
+msgstr "No se pudo reabrir la revisión."
+
+msgid "Dono(a) da organização:"
+msgstr "Propietario/a de la organización:"
+
+msgid "Nota corrigida"
+msgstr "Nota corregida"
+
+msgid "Corrigir esta nota"
+msgstr "Revisar esta nota"
+
+msgid "aceitar solicitação"
+msgstr "aceptar solicitud"
+
+msgid "Cancelar este convite?"
+msgstr "¿Cancelar esta invitación?"
+
+msgid "criar grupo"
+msgstr "crear grupo"
+
+msgid "Anexar comprovação de Raça/Cor - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar comprobante de raza/color - Formatos: (png, jpeg, pdf)"
+
+msgid "Aguardando o envio do termo de execução assinado."
+msgstr "A la espera del envío del convenio de ejecución firmado."
+
+msgid "O prazo desta designação já terminou. Informe um novo prazo futuro ou reabra sem prazo."
+msgstr "El plazo de esta designación ya terminó. Indique un nuevo plazo futuro o reabra sin plazo."
+
+msgid "Avaliador não encontrado."
+msgstr "Evaluador no encontrado."
+
+msgid "INSCRIÇÃO"
+msgstr "INSCRIPCIÓN"
+
+msgid "Reaberta"
+msgstr "Reabierta"
+
+msgid "Dia(s)"
+msgstr "Día(s)"
+
+msgid "Adicionar novo"
+msgstr "Agregar nuevo"
+
+msgid "Dispensa removida. A exigência volta a se aplicar à inscrição."
+msgstr "Se volvió a exigir el convenio. La exigencia vuelve a aplicarse a la inscripción."
+
+msgid "avaliações selecionadas de"
+msgstr "evaluaciones seleccionadas de"
+
+msgid "Esta correção já foi aplicada e não pode ser cancelada: o registro guarda a nota original do avaliador."
+msgstr "Esta revisión ya fue aplicada y no puede cancelarse: el registro conserva la nota original del evaluador."
+
+msgid "Nenhum campo do formulário foi liberado nesta designação."
+msgstr "No se habilitó ningún campo del formulario en esta designación."
+
+msgid "O prazo para envio do termo de execução está encerrado e o termo não foi enviado."
+msgstr "El plazo para enviar el convenio de ejecución terminó y el convenio no fue enviado."
+
+msgid "Data de fim da oportunidade:"
+msgstr "Fecha de fin de la oportunidad:"
+
+msgid "O conteúdo do certificado deve ser um texto"
+msgstr "El contenido del certificado debe ser un texto"
+
+msgid "Prazo ainda não iniciado"
+msgstr "Plazo todavía no iniciado"
+
+msgid "Resultado final publicado com sucesso e selos aplicados"
+msgstr "Resultado final publicado con éxito y sellos aplicados"
+
+msgid "O campo \"field\" da cláusula deve ser uma string não vazia."
+msgstr "El campo \"field\" de la cláusula debe ser un texto no vacío."
+
+msgid "Espaços com vínculo pendente"
+msgstr "Espacios con vínculo pendiente"
+
+msgid "As inscrições ainda não estão abertas"
+msgstr "Las inscripciones todavía no están abiertas"
+
+msgid "A fase de recurso informada não está vinculada a uma fase principal."
+msgstr "La fase de reclamo indicada no está vinculada a una fase principal."
+
+msgid "Desativar a exigência do termo de execução"
+msgstr "Desactivar la exigencia del convenio de ejecución"
+
+msgid "Remover todos os selos"
+msgstr "Quitar todos los sellos"
+
+msgid "Essa pessoa não possui oportunidades."
+msgstr "Esta persona no tiene oportunidades."
+
+msgid "Selos sensíveis ficam visíveis apenas para administradores, o dono da entidade e gestores de oportunidade."
+msgstr "Los sellos sensibles son visibles solo para administradores, el dueño de la entidad y los gestores de oportunidades."
+
+msgid "Dados da designação"
+msgstr "Datos de la designación"
+
+msgid "Visualização somente leitura — apenas o corretor designado pode enviar correções"
+msgstr "Vista de solo lectura — solo el revisor designado puede enviar revisiones"
+
+msgid "Prazo encerrado"
+msgstr "Plazo terminado"
+
+msgid "Salvando prazo..."
+msgstr "Guardando plazo..."
+
+msgid "Marque as designações que devem aplicar o resultado consolidado no status da inscrição quando o corretor enviar a correção. O lote marca somente as designações que ainda não têm a marcação — as já marcadas aparecem apenas como informação, sem seleção. Para desmarcar, use o modal de designação enquanto a correção não foi enviada; após o envio, a marcação não pode ser alterada."
+msgstr "Marque las designaciones que deben aplicar el resultado consolidado al estado de la inscripción cuando el revisor envíe la revisión. El lote marca solo las designaciones que todavía no tienen la marca; las ya marcadas aparecen solo como información, sin selección. Para desmarcar, use el modal de designación mientras la revisión no haya sido enviada; después del envío, la marca no puede modificarse."
+
+msgid "Tipo de correção"
+msgstr "Tipo de revisión"
+
+msgid "O prazo para envio do termo de execução encerrou em %s."
+msgstr "El plazo para enviar el convenio de ejecución terminó el %s."
+
+msgid "excluir link"
+msgstr "eliminar enlace"
+
+msgid "Ao marcar este selo como sensível, ele ficará oculto para o público e visível apenas para administradores, o dono da entidade e gestores de oportunidade. Deseja continuar?"
+msgstr "Al marcar este sello como sensible, quedará oculto para el público y visible solo para administradores, el dueño de la entidad y los gestores de oportunidades. ¿Desea continuar?"
+
+msgid "Critérios liberados para correção"
+msgstr "Criterios habilitados para revisión"
+
+msgid "Deseja publicar o resultado final?"
+msgstr "¿Desea publicar el resultado final?"
+
+msgid "Autoaplicação do resultado: desativada"
+msgstr "Autoaplicación del resultado: desactivada"
+
+msgid "correção já enviada — use a reabertura para gestionar a autoaplicação"
+msgstr "revisión ya enviada — use la reapertura para gestionar la autoaplicación"
+
+msgid "Selecione um campo do formulário"
+msgstr "Seleccione un campo del formulario"
+
+msgid "Confirma a troca do agente vinculado a todas as fases desta inscrição?"
+msgstr "¿Confirmas el cambio del agente vinculado en todas las fases de esta inscripción?"
+
+msgid "Esta inscrição está dispensada da exigência do termo de execução: a pendência não se aplica e a progressão para as fases seguintes está liberada."
+msgstr "A esta inscripción no se le exige el convenio de ejecución: no hay obligación pendiente y el avance a las fases siguientes está habilitado."
+
+msgid "Resultado corrigido (vigente)"
+msgstr "Resultado corregido (vigente)"
+
+msgid "Número do RG"
+msgstr "Número de documento (RG)"
+
+msgid "Campo invalidado"
+msgstr "Campo invalidado"
+
+msgid "Novo prazo final (opcional)"
+msgstr "Nuevo plazo final (opcional)"
+
+msgid "Autoaplicação atualizada."
+msgstr "Autoaplicación actualizada."
+
+msgid "A configuração de selos validadores não está disponível para Avaliação Técnica."
+msgstr "La configuración de sellos validadores no está disponible para la evaluación técnica."
+
+msgid "Selos validadores"
+msgstr "Sellos validadores"
+
+msgid "Essas são organizações criadas por você e cuja propriedade permanece em seu nome."
+msgstr "Estas son organizaciones creadas por usted y cuya propiedad permanece a su nombre."
+
+msgid "Anexar Certidão Fiscal - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar certificado fiscal - Formatos: (png, jpeg, pdf)"
+
+msgid "O campo %s do selo %s expira em %s."
+msgstr "El campo %s del sello %s vence el %s."
+
+msgid "Não foi possível carregar o ambiente de correção."
+msgstr "No se pudo cargar el entorno de revisión."
+
+msgid "Atenção: se o campo condicional estiver em branco, o invalidador é aplicado normalmente — ou seja, segue a configuração do selo. Assim, se qualquer campo invalidador estiver inválido, o selo se torna inválido automaticamente."
+msgstr "Atención: si el campo condicional está en blanco, el invalidante se aplica normalmente, es decir, sigue la configuración del sello. Así, si cualquier campo invalidante no es válido, el sello pasa a ser inválido automáticamente."
+
+msgid "Reabrir correção"
+msgstr "Reabrir revisión"
+
+msgid "Remover prazo (corretor pode corrigir a qualquer momento)"
+msgstr "Quitar plazo (el revisor puede enviar su revisión en cualquier momento)"
+
+msgid "Ao confirmar, a correção será aplicada à avaliação e a edição será bloqueada. Esta ação não pode ser desfeita."
+msgstr "Al confirmar, la revisión se aplicará a la evaluación y se bloqueará la edición. Esta acción no se puede deshacer."
+
+msgid "Anexe o documento que servirá de modelo para o termo de execução assinado (opcional, apenas PDF)."
+msgstr "Adjunte el documento que servirá de modelo para el convenio de ejecución firmado (opcional, solo PDF)."
+
+msgid "Você não colabora em nenhuma organização."
+msgstr "No colabora en ninguna organización."
+
+msgid "Por resultado"
+msgstr "Por resultado"
+
+msgid "Selo sensível/LGPD"
+msgstr "Sello sensible/LGPD"
+
+msgid "Capacidade de pessoas"
+msgstr "Capacidad de personas"
+
+msgid "Você ainda não adicionou nenhum colaborador neste evento."
+msgstr "Todavía no agregó ningún colaborador a este evento."
+
+msgid "Ano"
+msgstr "Año"
+
+msgid "Você saiu da organização."
+msgstr "Salió de la organización."
+
+msgid "Dispensada"
+msgstr "Sin exigencia"
+
+msgid "Expirado"
+msgstr "Vencido"
+
+msgid "Raça/cor - Declaração (anexo)"
+msgstr "Raza/color - Declaración (adjunto)"
+
+msgid "Dia"
+msgstr "Día"
+
+msgid "Os documentos registrados no perfil da organização podem ser utilizados no processo de inscrição em oportunidades. Os documentos apenas aparecerão publicamente no seu perfil se marcar a opção 'Mostrar publicamente'."
+msgstr "Los documentos registrados en el perfil de la organización pueden utilizarse en el proceso de inscripción a oportunidades. Los documentos solo aparecerán públicamente en su perfil si marca la opción «Mostrar públicamente»."
+
+msgid "Órgão emissor"
+msgstr "Organismo emisor"
+
+msgid "Resultado original"
+msgstr "Resultado original"
+
+msgid "O parâmetro id é obrigatório."
+msgstr "El parámetro id es obligatorio."
+
+msgid "O resultado preliminar precisa estar publicado para solicitar recurso"
+msgstr "El resultado preliminar debe estar publicado para solicitar un reclamo"
+
+msgid "Remover prazo individual"
+msgstr "Quitar plazo individual"
+
+msgid "Dados de identificação"
+msgstr "Datos de identificación"
+
+msgid "Resultado preliminar despublicado com sucesso"
+msgstr "Resultado preliminar despublicado con éxito"
+
+msgid "Nome de perfil"
+msgstr "Nombre de perfil"
+
+msgid "Somente registro"
+msgstr "Solo registro"
+
+msgid "As designações ignoradas não foram alteradas. Elas voltam a ficar elegíveis conforme o motivo informado (por exemplo, após reabertura de correção enviada)."
+msgstr "Las designaciones omitidas no se modificaron. Vuelven a ser elegibles según el motivo indicado (por ejemplo, tras la reapertura de una revisión enviada)."
+
+msgid "Não foi possível carregar as correções designadas."
+msgstr "No se pudieron cargar las revisiones designadas."
+
+msgid "Selecione um agente ativo para continuar."
+msgstr "Seleccione un agente activo para continuar."
+
+msgid "Oferece acessibilidade física (arquitetônica)?"
+msgstr "¿Ofrece accesibilidad física (arquitectónica)?"
+
+msgid "Designação não encontrada"
+msgstr "Designación no encontrada"
+
+msgid "Anexar Certidão Trabalhista - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar certificado laboral - Formatos: (png, jpeg, pdf)"
+
+msgid "Administra meu perfil desde:"
+msgstr "Administra mi perfil desde:"
+
+msgid "Campos do formulário"
+msgstr "Campos del formulario"
+
+msgid "Carregar mais avaliações"
+msgstr "Cargar más evaluaciones"
+
+msgid "O prazo só pode ser alterado em designações ativas. Para correções enviadas, use a reabertura."
+msgstr "El plazo solo puede modificarse en designaciones activas. Para revisiones enviadas, use la reapertura."
+
+msgid "Selo ID"
+msgstr "ID del sello"
+
+msgid "Atenção"
+msgstr "Atención"
+
+msgid "Telefone para informações"
+msgstr "Teléfono para información"
+
+msgid "Parecer técnico original"
+msgstr "Dictamen técnico original"
+
+msgid "Colaboro"
+msgstr "Colaboro"
+
+msgid "API pública"
+msgstr "API pública"
+
+msgid "Informe a data e hora de abertura da janela de envio do termo."
+msgstr "Indique la fecha y hora de apertura de la ventana de envío del convenio."
+
+msgid "Prazo do termo de execução prorrogado em %s"
+msgstr "Plazo del convenio de ejecución prorrogado el %s"
+
+msgid "Passaporte - anexo"
+msgstr "Pasaporte - adjunto"
+
+msgid "Os links serão exibidos publicamente e poderão ser acessados por qualquer pessoa."
+msgstr "Los enlaces se mostrarán públicamente y cualquier persona podrá acceder a ellos."
+
+msgid "Tipo de organização:"
+msgstr "Tipo de organización:"
+
+msgid "Reabrir todas as"
+msgstr "Reabrir todas las"
+
+msgid "Salvando designações..."
+msgstr "Guardando designaciones..."
+
+msgid "Você ainda não transferiu nenhuma organização."
+msgstr "Todavía no transfirió ninguna organización."
+
+msgid "Tipo de agente:"
+msgstr "Tipo de agente:"
+
+msgid "ENVIADA EM"
+msgstr "ENVIADA EL"
+
+msgid "A chave do invalidador deve ser um fieldKey não vazio."
+msgstr "La clave del invalidante debe ser un fieldKey no vacío."
+
+msgid "Dados gerais"
+msgstr "Datos generales"
+
+msgid "Alterar o prazo individual de envio (data e hora)"
+msgstr "Cambiar el plazo individual de envío (fecha y hora)"
+
+msgid "Somente correções enviadas podem ser reabertas."
+msgstr "Solo pueden reabrirse revisiones enviadas."
+
+msgid "Autoaplicar resultado nas designações de correção"
+msgstr "Autoaplicar resultado en las designaciones de revisión"
+
+msgid "(somente registro — nota oficial não alterada)"
+msgstr "(solo registro — la nota oficial no se modifica)"
+
+msgid "Parcialmente Válido"
+msgstr "Parcialmente válido"
+
+msgid "Os selos abaixo usam campos que ainda não existem no formulário. Inclua esses campos na inscrição para que a validação automática por selos possa funcionar."
+msgstr "Los sellos de abajo usan campos que todavía no existen en el formulario. Incluya esos campos en la inscripción para que la validación automática por sellos pueda funcionar."
+
+msgid "Comprovante de CNPJ"
+msgstr "Comprobante de CNPJ"
+
+msgid "Média original"
+msgstr "Promedio original"
+
+msgid "Dados de endereço"
+msgstr "Datos de domicilio"
+
+msgid "O campo sensível deve ser um booleano"
+msgstr "El campo sensible debe ser un booleano"
+
+msgid "Função(ões) na cultura"
+msgstr "Función(es) en la cultura"
+
+msgid "Data inválida: use o formato AAAA-MM-DD HH:MM."
+msgstr "Fecha no válida: use el formato AAAA-MM-DD HH:MM."
+
+msgid "Média corrigida"
+msgstr "Promedio corregido"
+
+msgid "Vínculos com outros espaços solicitados por você e que ainda aguardam aprovação."
+msgstr "Vínculos con otros espacios que solicitó y que aún esperan aprobación."
+
+msgid "Correção enviada, edição bloqueada."
+msgstr "Revisión enviada, edición bloqueada."
+
+msgid "inativo"
+msgstr "inactivo"
+
+msgid "Capacidade máxima de pessoas"
+msgstr "Capacidad máxima de personas"
+
+msgid "Perfis que administro"
+msgstr "Perfiles que administro"
+
+msgid "O prazo final da correção não pode estar no passado."
+msgstr "El plazo final de la revisión no puede estar en el pasado."
+
+msgid "(ver mais)"
+msgstr "(ver más)"
+
+msgid "Esse evento não possui proprietário."
+msgstr "Este evento no tiene propietario."
+
+msgid "Enviar termo de execução"
+msgstr "Enviar convenio de ejecución"
+
+msgid "adicionar agente"
+msgstr "agregar agente"
+
+msgid "As avaliações foram reabertas, mas não foi possível atualizar a lista. Recarregue a página."
+msgstr "Las evaluaciones se reabrieron, pero no se pudo actualizar la lista. Recargue la página."
+
+msgid "Este modal só pode ser aberto na fase de recurso, por gestores da fase principal, em método de avaliação não-técnico."
+msgstr "Este modal solo puede abrirse en la fase de reclamo, por gestores de la fase principal, en un método de evaluación no técnico."
+
+msgid "Correção reaberta. O corretor foi notificado."
+msgstr "Revisión reabierta. Se notificó al revisor."
+
+msgid "Nenhum administrador adicionado."
+msgstr "Ningún administrador agregado."
+
+msgid "Quando o proponente possuir todos os selos abaixo plenamente válidos no momento de entrada da inscrição nesta fase, a inscrição é dispensada automaticamente (status 10) e avança para a próxima fase, sem passar por avaliação manual."
+msgstr "Cuando el postulante tenga todos los sellos de abajo plenamente válidos en el momento en que la inscripción entra en esta fase, la inscripción pasa automáticamente (estado 10) y avanza a la fase siguiente, sin pasar por evaluación manual."
+
+msgid "Um selo sensível aplicado à sua entidade teve uma alteração de status. Acesse sua página para mais detalhes."
+msgstr "Un sello sensible aplicado a su entidad tuvo un cambio de estado. Acceda a su página para ver más detalles."
+
+msgid "Termo de execução"
+msgstr "Convenio de ejecución"
+
+msgid "Antes de publicar o resultado do recurso, verifique cuidadosamente se todos os recursos foram avaliados e aplicados."
+msgstr "Antes de publicar el resultado del reclamo, verifique con cuidado que todos los reclamos hayan sido evaluados y aplicados."
+
+msgid "Marcando..."
+msgstr "Marcando..."
+
+msgid "excluir administrador"
+msgstr "eliminar administrador"
+
+msgid "Para exigir o termo de execução é obrigatório informar a abertura e o fechamento da janela de envio."
+msgstr "Para exigir el convenio de ejecución es obligatorio indicar la apertura y el cierre de la ventana de envío."
+
+msgid "adicionar novo"
+msgstr "agregar nuevo"
+
+msgid "Complemento (ou ponto de referência)"
+msgstr "Complemento (o punto de referencia)"
+
+msgid "Proprietário"
+msgstr "Propietario"
+
+msgid "Isenção inativa"
+msgstr "Pase automático inactivo"
+
+msgid "Transferi"
+msgstr "Transferí"
+
+msgid "Não foi possível enviar o termo de execução."
+msgstr "No se pudo enviar el convenio de ejecución."
+
+msgid "Avaliação automática por selos"
+msgstr "Evaluación automática por sellos"
+
+msgid "Conexão com o agente"
+msgstr "Conexión con el agente"
+
+msgid "Prazo atual: sem prazo definido"
+msgstr "Plazo actual: sin plazo definido"
+
+msgid "Você foi convidado para ser:"
+msgstr "Fue invitado/a a ser:"
+
+msgid "[Selo oculto]"
+msgstr "[Sello oculto]"
+
+msgid "Inscrição dispensada da exigência do termo de execução."
+msgstr "Se dejó de exigir el convenio de ejecución a la inscripción."
+
+msgid "Documentos de identificação"
+msgstr "Documentos de identificación"
+
+msgid "Selos validadores removidos. A isenção automática foi desativada nesta fase."
+msgstr "Sellos validadores quitados. El pase automático se desactivó en esta fase."
+
+msgid "O selo %d em \"conditions\" não está na lista de selos configurados."
+msgstr "El sello %d en \"conditions\" no está en la lista de sellos configurados."
+
+msgid "Ativar autoaplicação"
+msgstr "Activar autoaplicación"
+
+msgid "Você não tem permissão para acessar o ambiente de correção desta designação."
+msgstr "No tiene permiso para acceder al entorno de revisión de esta designación."
+
+msgid "Anexar comprovação de Pessoa com Deficiência - Formatos: (png, jpeg, pdf)"
+msgstr "Adjuntar comprobante de persona con discapacidad - Formatos: (png, jpeg, pdf)"
+
+msgid "Selecione o novo corretor para confirmar"
+msgstr "Seleccione el nuevo revisor para confirmar"
+
+msgid "Parecer da Comissão de Recursos"
+msgstr "Dictamen de la Comisión de Reclamos"
+
+msgid "Campos invalidadores tornam o selo inteiro inválido se expirarem, mesmo que os demais campos estejam dentro do prazo. Deseja continuar?"
+msgstr "Los campos invalidantes hacen inválido todo el sello si vencen, aunque los demás campos estén dentro del plazo. ¿Desea continuar?"
+
+msgid "O valor do período deve ser um inteiro maior ou igual a 1"
+msgstr "El valor del período debe ser un entero mayor o igual a 1"
+
+msgid "Perfil"
+msgstr "Perfil"
+
+msgid "O ID da avaliação original (originalEvaluation) é obrigatório."
+msgstr "El ID de la evaluación original (originalEvaluation) es obligatorio."
+
+msgid "Designado"
+msgstr "Designado"
+
+msgid "Prazo final da correção (opcional)"
+msgstr "Plazo final de la revisión (opcional)"
+
+msgid "Dispensado da exigência do termo de execução"
+msgstr "Sin exigencia de convenio de ejecución"
+
+msgid "Nenhum convite pendente."
+msgstr "Ninguna invitación pendiente."
+
+msgid "Diferença (média corrigida - média original)"
+msgstr "Diferencia (promedio corregido - promedio original)"
+
+msgid "As ações do termo de execução não estão disponíveis neste contexto."
+msgstr "Las acciones del convenio de ejecución no están disponibles en este contexto."
+
+msgid "Pré-visualização"
+msgstr "Vista previa"
+
+msgid "Ignoradas"
+msgstr "Omitidas"
+
+msgid "O prazo para envio dessa inscrição foi encerrado"
+msgstr "El plazo para enviar esta inscripción terminó"
+
+msgid "Corrigir avaliação"
+msgstr "Revisar evaluación"
+
+msgid "Campo do formulário"
+msgstr "Campo del formulario"
+
+msgid "Selecione ao menos um critério"
+msgstr "Seleccione al menos un criterio"
+
+msgid "Administradores do perfil podem visualizar e editar os dados públicos do espaço que administram, além de transferir, editar e/ou excluir a entidade. A administração dos perfis só é possível mediante a autorização do proprietário do perfil."
+msgstr "Los administradores del perfil pueden ver y editar los datos públicos del espacio que administran, además de transferir, editar o eliminar la entidad. La administración de perfiles solo es posible con la autorización del propietario del perfil."
+
+msgid "Conexão com o espaço"
+msgstr "Conexión con el espacio"
+
+msgid "Prazo encerrado em"
+msgstr "Plazo terminado el"
+
+msgid "ver todos"
+msgstr "ver todos"
+
+msgid "Defina a janela de envio do termo de execução assinado pelos selecionados. A abertura e o fechamento são obrigatórios."
+msgstr "Defina la ventana de envío del convenio de ejecución firmado por los seleccionados. La apertura y el cierre son obligatorios."
+
+msgid "O valor do período é obrigatório quando há expiração"
+msgstr "El valor del período es obligatorio cuando hay vencimiento"
+
+msgid "Para cada selo, você pode fazer com que um campo invalidador só seja exigido quando o proponente preencher determinado campo do formulário. Quando a condição não se aplica, o invalidador é relevado (não barra o proponente)."
+msgstr "Para cada sello, puede hacer que un campo invalidante solo se exija cuando el postulante complete determinado campo del formulario. Cuando la condición no se aplica, se exime el invalidante (no frena al postulante)."
+
+msgid "Configurar validade"
+msgstr "Configurar validez"
+
+msgid "Publicar resultado preliminar"
+msgstr "Publicar resultado preliminar"
+
+msgid "Faça upload do seu vídeo em alguma plataforma de hospedagem de vídeos e insira na plataforma Mapas através da URL. Os vídeos serão exibidos publicamente e poderão ser acessados por qualquer pessoa."
+msgstr "Suba su video a alguna plataforma de alojamiento de videos e insértelo en la plataforma Mapas mediante la URL. Los videos se mostrarán públicamente y cualquier persona podrá acceder a ellos."
+
+msgid "Substituindo..."
+msgstr "Reemplazando..."
+
+msgid "Nenhuma solicitação recebida pendente."
+msgstr "Ninguna solicitud recibida pendiente."
+
+msgid "Autoaplicação do resultado: ativada"
+msgstr "Autoaplicación del resultado: activada"
+
+msgid "Os valores aceitos devem ser escalares."
+msgstr "Los valores aceptados deben ser escalares."
+
+msgid "Esse projeto não possui subprojetos."
+msgstr "Este proyecto no tiene subproyectos."
+
+msgid "Mês"
+msgstr "Mes"
+
+msgid "Se um campo invalidador expirar, o selo inteiro será considerado inválido, mesmo que outros campos estejam dentro do prazo."
+msgstr "Si un campo invalidante vence, todo el sello se considerará inválido, aunque otros campos estén dentro del plazo."
+
+msgid "De <strong>{startAt}</strong> a <strong>{endAt}</strong> às <strong>{endHour}</strong>"
+msgstr "Del <strong>{startAt}</strong> al <strong>{endAt}</strong> a las <strong>{endHour}</strong>"
+
+msgid "Campos liberados pelo gestor na designação. Use-os para refazer a análise antes de corrigir a nota."
+msgstr "Campos habilitados por el gestor en la designación. Úselos para rehacer el análisis antes de corregir la nota."
+
+msgid "O prazo da correção da avaliação da inscrição %s em %s foi alterado pela gestão. Novo prazo: %s."
+msgstr "La gestión modificó el plazo de la revisión de la evaluación de la inscripción %s en %s. Nuevo plazo: %s."
+
+msgid "Dispensada por selos"
+msgstr "Pasó automáticamente por sellos"
+
+msgid "Esse espaço não possui subespaços."
+msgstr "Este espacio no tiene subespacios."
+
+msgid "Esse espaço não possui proprietário."
+msgstr "Este espacio no tiene propietario."
+
+msgid "Prazo alterado. O corretor foi notificado."
+msgstr "Plazo modificado. Se notificó al revisor."
+
+msgid "Tipo de arquivo não suportado. Envie apenas arquivo em PDF."
+msgstr "Tipo de archivo no admitido. Envíe solo archivos PDF."
+
+msgid "Não foi possível localizar a inscrição da fase principal deste recurso"
+msgstr "No se pudo localizar la inscripción de la fase principal de este reclamo"
+
+msgid "Registra os selos e configuração vigente no momento em que a isenção foi concedida. Complementa o sistema de entity_revision."
+msgstr "Registra los sellos y la configuración vigente en el momento en que se concedió el pase automático. Complementa el sistema de entity_revision."
+
+msgid "Esse projeto não possui proprietário."
+msgstr "Este proyecto no tiene propietario."
+
+msgid "Validado por {authority}. Este campo expira em {date} e já pode ser atualizado."
+msgstr "Validado por {authority}. Este campo vence el {date} y ya puede actualizarse."
+
+msgid "Sim, dispensar"
+msgstr "Sí, no exigir"
+
+msgid "PRAZO"
+msgstr "PLAZO"
+
+msgid "Remover dispensa"
+msgstr "Volver a exigir el convenio"
+
+msgid "Informe a data e a hora do novo prazo. Sem hora definida, vale 23:59 do dia escolhido."
+msgstr "Indique la fecha y la hora del nuevo plazo. Si no define la hora, vale hasta las 23:59 del día elegido."
+
+msgid "Comprovação de Pessoa com Deficiência"
+msgstr "Comprobante de persona con discapacidad"
+
+msgid "Essa organização não possui proprietário."
+msgstr "Esta organización no tiene propietario."
+
+msgid "Carregando avaliações"
+msgstr "Cargando evaluaciones"
+
+msgid "Reabrir selecionadas"
+msgstr "Reabrir seleccionadas"
+
+msgid "O início da correção não pode ser posterior ao prazo final."
+msgstr "El inicio de la revisión no puede ser posterior al plazo final."
+
+msgid "Exibir nome do avaliador original para o corretor"
+msgstr "Mostrar al revisor el nombre del evaluador original"
+
+msgid "Você não tem permissão para usar nenhum selo. A isenção automática não pode ser configurada."
+msgstr "No tiene permiso para usar ningún sello. El pase automático no puede configurarse."
+
+msgid "Reabrir sem prazo"
+msgstr "Reabrir sin plazo"
+
+msgid "Enviar definitivamente"
+msgstr "Enviar definitivamente"
+
+msgid "Abertura da janela de envio do termo"
+msgstr "Apertura de la ventana de envío del convenio"
+
+msgid "Esse espaço não possui selos."
+msgstr "Este espacio no tiene sellos."
+
+msgid "Nenhuma avaliação encontrada para esta inscrição."
+msgstr "No se encontró ninguna evaluación para esta inscripción."
+
+msgid "Status original"
+msgstr "Estado original"
+
+msgid "Trocar projeto vinculado"
+msgstr "Cambiar proyecto vinculado"
+
+msgid "Virtual ou físico"
+msgstr "Virtual o físico"
+
+msgid "Este CNPJ já está cadastrado em nosso sistema."
+msgstr "Este CNPJ ya está registrado en nuestro sistema."
+
+msgid "O CNPJ é inválido."
+msgstr "El CNPJ no es válido."
+
+msgid "Defina o limite de inscritos por agente responsável pela avaliação."
+msgstr "Defina el límite de inscripciones por agente responsable de la evaluación."
+
+msgid "Valor total que esse edital irá disponibilizar."
+msgstr "Monto total que esta convocatoria pondrá a disposición."
+
+msgid "Quantidades de vagas que esse edital irá disponibilizar."
+msgstr "Cantidad de cupos que esta convocatoria pondrá a disposición."
+
+msgid "Seu nome completo ou jurídico deve ser informado."
+msgstr "Debe indicar su nombre completo o razón social."
+
+msgid "Campo aberto para edição na prestação de contas "
+msgstr "Campo abierto para edición en la rendición de cuentas "
+
+msgid "Aviso sobre a mudança do seu status no(a) "
+msgstr "Aviso sobre el cambio de estado de su inscripción en "
+
+msgid "Ao habilitar esta configuração, os avaliadores deverão considerar a exequibilidade da inscrição."
+msgstr "Al habilitar esta configuración, los evaluadores deberán considerar la viabilidad de la inscripción."
+
+msgid "Se a maioria dos avaliadores considerarem a inabilitação por exequibilidade, a mesma será marcada com o status de inválida para o dono do edital, que ainda assim poderá mudar seu status para válida."
+msgstr "Si la mayoría de los evaluadores considera que la inscripción debe inhabilitarse por inviabilidad, quedará marcada con el estado inválida para quien administra la convocatoria, que aun así podrá cambiar su estado a válida."
+
+msgid "Aviso sobre a sua inscrição na "
+msgstr "Aviso sobre su inscripción en "
+
+msgid "Entre no site com seu usuário para "
+msgstr "Ingrese al sitio con su usuario para "
+
+msgid "Data de Expiração"
+msgstr "Fecha de vencimiento"
+
+msgid "Importar Campos"
+msgstr "Importar campos"
 
 
 msgid "Comissão"
