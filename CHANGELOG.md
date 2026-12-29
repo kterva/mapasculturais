@@ -8,6 +8,7 @@ e este projeto adere ao [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ## [UNRELEASED]
 
 ### Melhorias
+- **Máscaras de documentos, telefone e CEP configuráveis**: as máscaras de CPF, CNPJ, CEP, RG, CNH e telefone deixam de ser fixas nas telas e passam a vir de `app.fieldMasks` (variável `FIELD_MASKS`). O padrão continua o brasileiro; uma máscara vazia desativa o campo.
 - Melhora a navegação entre etapas na configuração do formulário de inscrição no celular. Deslizar sobre o nome de uma etapa rola a lista, e arrastar pelo ícone ao lado do nome muda a ordem. O botão "Adicionar etapa" fica em uma linha própria.
 
 ### Correções
